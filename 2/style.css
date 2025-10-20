@@ -1,0 +1,81 @@
+/* Light theme (default) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    transition: background-color 0.5s, color 0.5s;
+    padding: 20px;
+}
+
+/* Dark theme styles */
+body.dark-theme {
+    background-color: #333;
+    color: #f0f0f0;
+}
+
+h2, p {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+button#toggleTheme {
+    background-color: #007bff;
+    color: white;
+}
+
+body.dark-theme button#toggleTheme {
+    background-color: #6c757d;
+}
+
+#username-form {
+    margin-top: 20px;
+}
+
+input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#display-username {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+section {
+    margin-top: 20px;
+    padding: 12px 0;
+}
+
+input[type="password"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 8px;
+}
+
+input[type="checkbox"]#show-password {
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+label[for="show-password"] {
+    margin-left: 4px;
+    font-size: 15px;
+    vertical-align: middle;
+}
+
+/* Optional: style for dark theme */
+body.dark-theme input[type="password"] {
+    background-color: #444;
+    color: #f0f0f0;
+    border: 1px solid #888;
+}
